@@ -1,0 +1,7 @@
+name: homelab-mcp
+version: 0.4.5
+description: "Authenticates as this profile's own Authentik service account (OAuth client_credentials) and proxies an MCP server over stdio, so the server authorises the agent as itself and no static bearer is stored."
+author: Purple Girafa
+license: Apache-2.0
+provides_servers:
+  - homelab

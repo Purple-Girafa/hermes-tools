@@ -1,0 +1,32 @@
+[project]
+name = "hermes-plugin-homelab-mcp"
+version = "0.4.5"
+description = "stdio MCP bridge authenticated as the profile's Authentik service account"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+
+[project.urls]
+Homepage = "https://github.com/Purple-Girafa/hermes-tools"
+Repository = "https://github.com/Purple-Girafa/hermes-tools"
+
+[dependency-groups]
+dev = ["pytest", "ruff", "hypothesis"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "N", "UP", "B", "C4", "SIM", "BLE", "RUF"]
+# N999: the plugin directory is hyphenated by Hermes convention, which ruff reads as an
+# invalid package name; the module is imported flat (bridge.py) from the repo root.
+ignore = ["N999"]
+
+[tool.ruff.lint.per-file-ignores]
+# A bridge must answer every message: the broad catches are the contract, not a bug.
+"bridge.py" = ["BLE001"]
+"tests/test_bridge.py" = ["BLE001", "S101"]

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "homelab-mcp",
+  "version": "0.4.5",
+  "description": "Authenticates as this profile's own Authentik service account (OAuth client_credentials) and proxies an MCP server over stdio, so the server authorises the agent as itself and no static bearer is stored.",
+  "author": {
+    "name": "Purple Girafa"
+  },
+  "homepage": "https://github.com/Purple-Girafa/hermes-tools",
+  "repository": "https://github.com/Purple-Girafa/hermes-tools",
+  "license": "Apache-2.0",
+  "keywords": [
+    "mcp",
+    "oauth",
+    "client-credentials",
+    "authentik"
+  ]
+}

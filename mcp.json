@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "homelab": {
+      "type": "stdio",
+      "command": "python3",
+      "args": [
+        "${PLUGIN_ROOT}/bridge.py"
+      ],
+      "env": {
+        "HOMELAB_MCP_URL": "${HOMELAB_MCP_URL}",
+        "HOMELAB_MCP_TOKEN_URL": "${HOMELAB_MCP_TOKEN_URL}",
+        "HOMELAB_MCP_CLIENT_ID": "${HOMELAB_MCP_CLIENT_ID}",
+        "HOMELAB_MCP_CLIENT_SECRET": "${HOMELAB_MCP_CLIENT_SECRET}",
+        "HOMELAB_MCP_SCOPE": "${HOMELAB_MCP_SCOPE}",
+        "HOMELAB_MCP_TIMEOUT": "${HOMELAB_MCP_TIMEOUT}",
+        "HOMELAB_MCP_MAX_BYTES": "${HOMELAB_MCP_MAX_BYTES}",
+        "HOMELAB_MCP_MAX_FRAME": "${HOMELAB_MCP_MAX_FRAME}"
+      }
+    }
+  }
+}
